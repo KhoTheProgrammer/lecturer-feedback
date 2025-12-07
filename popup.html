@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNIMA Feedback Auto-Fill</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📝 Lecturer Feedback</h1>
+      <p class="subtitle">Auto-Fill Tool</p>
+    </div>
+
+    <div class="content">
+      <div class="info-box">
+        <p>This tool will automatically fill out the lecturer evaluation form with random responses.</p>
+      </div>
+
+      <div class="settings">
+        <h3>Settings</h3>
+        
+        <div class="setting-item">
+          <label for="rating-preference">Default Rating:</label>
+          <select id="rating-preference">
+            <option value="random">Random (1-5)</option>
+            <option value="high">High (4-5)</option>
+            <option value="medium">Medium (3-4)</option>
+            <option value="low">Low (1-2)</option>
+            <option value="neutral">Neutral (3)</option>
+          </select>
+        </div>
+
+        <div class="setting-item">
+          <label>
+            <input type="checkbox" id="auto-submit" />
+            Auto-submit after filling
+          </label>
+        </div>
+
+        <div class="setting-item">
+          <label>
+            <input type="checkbox" id="fill-comments" checked />
+            Fill comment fields
+          </label>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="fill-current" class="btn btn-primary">
+          Fill Current Form
+        </button>
+        <button id="fill-all" class="btn btn-success">
+          Fill All Lecturers
+        </button>
+      </div>
+
+      <div id="status" class="status hidden"></div>
+    </div>
+
+    <div class="footer">
+      <p>⚠️ Use responsibly. Consider providing genuine feedback.</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
