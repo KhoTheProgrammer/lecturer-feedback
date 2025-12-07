@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Evaluation Form - UNIMA</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .form-container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+        }
+        .question {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+        }
+        .question label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .radio-group label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+            resize: vertical;
+        }
+        select {
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            width: 200px;
+        }
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 30px;
+        }
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        .info-box {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        .lecturer-info {
+            background: #e7f3ff;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>📝 Course Evaluation Form - TEST PAGE</h1>
+        
+        <div class="info-box">
+            <strong>ℹ️ This is a TEST page</strong><br>
+            Use this to test the browser extension before using it on the actual UNIMA portal.
+            The extension should work the same way here as it does on the real evaluation form.
+        </div>
+
+        <div class="lecturer-info">
+            <strong>Lecturer:</strong> Dr. Test Lecturer<br>
+            <strong>Course:</strong> COM 101 - Introduction to Computing<br>
+            <strong>Semester:</strong> 2024/2025
+        </div>
+
+        <form id="evaluationForm">
+            <h2>Section A: Teaching Effectiveness</h2>
+
+            <div class="question">
+                <label>1. The lecturer demonstrates thorough knowledge of the subject matter</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q1" value="5"> 5 - Strongly Agree</label>
+                    <label><input type="radio" name="q1" value="4"> 4 - Agree</label>
+                    <label><input type="radio" name="q1" value="3"> 3 - Neutral</label>
+                    <label><input type="radio" name="q1" value="2"> 2 - Disagree</label>
+                    <label><input type="radio" name="q1" value="1"> 1 - Strongly Disagree</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>2. The lecturer explains concepts clearly and effectively</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q2" value="5"> 5 - Strongly Agree</label>
+                    <label><input type="radio" name="q2" value="4"> 4 - Agree</label>
+                    <label><input type="radio" name="q2" value="3"> 3 - Neutral</label>
+                    <label><input type="radio" name="q2" value="2"> 2 - Disagree</label>
+                    <label><input type="radio" name="q2" value="1"> 1 - Strongly Disagree</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>3. The lecturer is well prepared for classes</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q3" value="5"> 5 - Strongly Agree</label>
+                    <label><input type="radio" name="q3" value="4"> 4 - Agree</label>
+                    <label><input type="radio" name="q3" value="3"> 3 - Neutral</label>
+                    <label><input type="radio" name="q3" value="2"> 2 - Disagree</label>
+                    <label><input type="radio" name="q3" value="1"> 1 - Strongly Disagree</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>4. The lecturer encourages student participation and questions</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q4" value="5"> 5 - Strongly Agree</label>
+                    <label><input type="radio" name="q4" value="4"> 4 - Agree</label>
+                    <label><input type="radio" name="q4" value="3"> 3 - Neutral</label>
+                    <label><input type="radio" name="q4" value="2"> 2 - Disagree</label>
+                    <label><input type="radio" name="q4" value="1"> 1 - Strongly Disagree</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>5. The lecturer provides timely and helpful feedback</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q5" value="5"> 5 - Strongly Agree</label>
+                    <label><input type="radio" name="q5" value="4"> 4 - Agree</label>
+                    <label><input type="radio" name="q5" value="3"> 3 - Neutral</label>
+                    <label><input type="radio" name="q5" value="2"> 2 - Disagree</label>
+                    <label><input type="radio" name="q5" value="1"> 1 - Strongly Disagree</label>
+                </div>
+            </div>
+
+            <h2>Section B: Course Organization</h2>
+
+            <div class="question">
+                <label>6. The course objectives were clearly stated</label>
+                <select name="q6">
+                    <option value="">-- Select --</option>
+                    <option value="5">5 - Strongly Agree</option>
+                    <option value="4">4 - Agree</option>
+                    <option value="3">3 - Neutral</option>
+                    <option value="2">2 - Disagree</option>
+                    <option value="1">1 - Strongly Disagree</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>7. The course materials were helpful and relevant</label>
+                <select name="q7">
+                    <option value="">-- Select --</option>
+                    <option value="5">5 - Strongly Agree</option>
+                    <option value="4">4 - Agree</option>
+                    <option value="3">3 - Neutral</option>
+                    <option value="2">2 - Disagree</option>
+                    <option value="1">1 - Strongly Disagree</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>8. The workload was appropriate for the course</label>
+                <select name="q8">
+                    <option value="">-- Select --</option>
+                    <option value="5">5 - Strongly Agree</option>
+                    <option value="4">4 - Agree</option>
+                    <option value="3">3 - Neutral</option>
+                    <option value="2">2 - Disagree</option>
+                    <option value="1">1 - Strongly Disagree</option>
+                </select>
+            </div>
+
+            <h2>Section C: Comments</h2>
+
+            <div class="question">
+                <label>9. What did you like most about this course?</label>
+                <textarea name="comment1" rows="4" placeholder="Enter your comments here..."></textarea>
+            </div>
+
+            <div class="question">
+                <label>10. What suggestions do you have for improvement?</label>
+                <textarea name="comment2" rows="4" placeholder="Enter your comments here..."></textarea>
+            </div>
+
+            <div class="question">
+                <label>11. Additional comments</label>
+                <textarea name="comment3" rows="4" placeholder="Enter your comments here..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Evaluation</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('evaluationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Count filled fields
+            let filled = 0;
+            let total = 0;
+            
+            // Check radio buttons
+            for (let i = 1; i <= 5; i++) {
+                total++;
+                if (document.querySelector(`input[name="q${i}"]:checked`)) {
+                    filled++;
+                }
+            }
+            
+            // Check selects
+            for (let i = 6; i <= 8; i++) {
+                total++;
+                if (document.querySelector(`select[name="q${i}"]`).value) {
+                    filled++;
+                }
+            }
+            
+            // Check textareas
+            document.querySelectorAll('textarea').forEach(ta => {
+                total++;
+                if (ta.value.trim()) {
+                    filled++;
+                }
+            });
+            
+            alert(`Form submitted!\n\nFilled: ${filled}/${total} fields\n\nThis is just a test page. On the real portal, this would submit your evaluation.`);
+        });
+    </script>
+</body>
+</html>

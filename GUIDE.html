@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIMA Feedback Extension - Installation Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 24px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .step h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .step p {
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        .step code {
+            background: #e9ecef;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .info {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 10px 10px 10px 0;
+            transition: transform 0.2s;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .feature {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📝 UNIMA Lecturer Feedback Auto-Fill</h1>
+            <p>Installation & Usage Guide</p>
+        </div>
+
+        <div class="content">
+            <div class="warning">
+                <strong>⚠️ Important Notice:</strong> This extension is designed to help with tedious form filling. However, please consider providing genuine feedback to help improve teaching quality. Use responsibly and check your university's policies.
+            </div>
+
+            <div class="section">
+                <h2>✨ Features</h2>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <div class="feature-icon">🎲</div>
+                        <h3>Random Responses</h3>
+                        <p>Automatically generates random ratings for all questions</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">⚙️</div>
+                        <h3>Customizable</h3>
+                        <p>Choose rating preferences and auto-submit options</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">⚡</div>
+                        <h3>One-Click Fill</h3>
+                        <p>Fill entire forms with a single click</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Private & Secure</h3>
+                        <p>No data collection, works locally in your browser</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📦 Installation (Chrome/Edge/Brave)</h2>
+                
+                <div class="step">
+                    <h3>Step 1: Open Extension Settings</h3>
+                    <p>• Open your browser (Chrome, Edge, or Brave)</p>
+                    <p>• Type in the address bar: <code>chrome://extensions/</code></p>
+                    <p>• Press Enter</p>
+                </div>
+
+                <div class="step">
+                    <h3>Step 2: Enable Developer Mode</h3>
+                    <p>• Look at the TOP-RIGHT corner of the page</p>
+                    <p>• Find the "Developer mode" toggle switch</p>
+                    <p>• Click it to turn it ON (it should turn blue)</p>
+                </div>
+
+                <div class="step">
+                    <h3>Step 3: Load the Extension</h3>
+                    <p>• Click the "Load unpacked" button (top-left area)</p>
+                    <p>• A file browser will open</p>
+                    <p>• Navigate to the <code>lecturer-feedback</code> folder</p>
+                    <p>• Click "Select Folder" or "Open"</p>
+                </div>
+
+                <div class="step">
+                    <h3>Step 4: Verify Installation</h3>
+                    <p>• You should see "UNIMA Lecturer Feedback Auto-Fill" in the list</p>
+                    <p>• Look for the extension icon in your browser toolbar</p>
+                    <p>• If you don't see it, click the puzzle icon and pin it</p>
+                </div>
+
+                <div class="success">
+                    <strong>✅ Installation Complete!</strong> The extension is now ready to use.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📖 How to Use</h2>
+                
+                <div class="step">
+                    <h3>1. Log in to the Portal</h3>
+                    <p>• Go to <code>https://students.unima.ac.mw/</code></p>
+                    <p>• Enter your username and password</p>
+                    <p>• Navigate to the course evaluation page</p>
+                </div>
+
+                <div class="step">
+                    <h3>2. Open the Extension</h3>
+                    <p>• Click the extension icon in your browser toolbar</p>
+                    <p>• A popup will appear with options</p>
+                </div>
+
+                <div class="step">
+                    <h3>3. Configure Settings (Optional)</h3>
+                    <p>• <strong>Default Rating:</strong> Choose how ratings should be generated</p>
+                    <ul>
+                        <li>Random (1-5): Completely random</li>
+                        <li>High (4-5): Mostly positive ratings</li>
+                        <li>Medium (3-4): Neutral to positive</li>
+                        <li>Low (1-2): Mostly negative</li>
+                        <li>Neutral (3): All ratings will be 3</li>
+                    </ul>
+                    <p>• <strong>Auto-submit:</strong> Check to automatically submit after filling</p>
+                    <p>• <strong>Fill comments:</strong> Check to add generic positive comments</p>
+                </div>
+
+                <div class="step">
+                    <h3>4. Fill the Form</h3>
+                    <p>• Click <strong>"Fill Current Form"</strong> to fill the current lecturer's evaluation</p>
+                    <p>• OR click <strong>"Fill All Lecturers"</strong> to process all evaluations</p>
+                </div>
+
+                <div class="step">
+                    <h3>5. Submit</h3>
+                    <p>• If auto-submit is enabled, the form submits automatically</p>
+                    <p>• Otherwise, review the form and click submit manually</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🔧 Troubleshooting</h2>
+                
+                <div class="info">
+                    <strong>Extension icon doesn't appear:</strong>
+                    <ul>
+                        <li>Go to <code>chrome://extensions/</code></li>
+                        <li>Make sure the extension is enabled (toggle ON)</li>
+                        <li>Click the puzzle icon in toolbar and pin the extension</li>
+                    </ul>
+                </div>
+
+                <div class="info">
+                    <strong>Form doesn't fill:</strong>
+                    <ul>
+                        <li>Make sure you're on the evaluation page</li>
+                        <li>Refresh the page (F5) and try again</li>
+                        <li>Wait for the page to load completely</li>
+                    </ul>
+                </div>
+
+                <div class="info">
+                    <strong>Extension not loading:</strong>
+                    <ul>
+                        <li>Check that all files are in the folder</li>
+                        <li>Make sure <code>manifest.json</code> exists</li>
+                        <li>Go to <code>chrome://extensions/</code> and click reload</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📤 Sharing with Friends</h2>
+                <p>To share this extension with friends:</p>
+                <ol>
+                    <li>Right-click on the <code>lecturer-feedback</code> folder</li>
+                    <li>Select "Compress" or "Create Archive"</li>
+                    <li>Send the zip file to your friend</li>
+                    <li>Share this guide with them</li>
+                </ol>
+                <p style="margin-top: 15px;">Or use the <code>package.sh</code> script to create a zip file automatically!</p>
+            </div>
+
+            <div class="section">
+                <h2>🛡️ Privacy & Security</h2>
+                <ul>
+                    <li>✅ No data collection - nothing is stored or transmitted</li>
+                    <li>✅ Local operation - all processing happens in your browser</li>
+                    <li>✅ No external servers - no data sent anywhere</li>
+                    <li>✅ Open source - all code is visible and reviewable</li>
+                    <li>✅ Credentials safe - your login info is never accessed</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Made with ❤️ for UNIMA Students</strong></p>
+            <p style="margin-top: 10px;">Version 1.0.0</p>
+            <p style="margin-top: 10px; font-size: 12px;">
+                ⚠️ Use responsibly. Consider providing genuine feedback to help improve teaching quality.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
