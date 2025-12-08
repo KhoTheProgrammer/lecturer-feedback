@@ -1,7 +1,7 @@
 // Popup script for the extension
 document.addEventListener('DOMContentLoaded', function() {
   const fillCurrentBtn = document.getElementById('fill-current');
-  const fillAllBtn = document.getElementById('fill-all');
+  // const fillAllBtn = document.getElementById('fill-all'); // Coming soon!
   const statusDiv = document.getElementById('status');
   const ratingPreference = document.getElementById('rating-preference');
   const autoSubmit = document.getElementById('auto-submit');
@@ -59,7 +59,8 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
-  // Fill all lecturers
+  // Fill all lecturers - Coming soon!
+  /*
   fillAllBtn.addEventListener('click', async function() {
     showStatus('Filling all forms...', 'info');
     
@@ -84,6 +85,7 @@ document.addEventListener('DOMContentLoaded', function() {
       showStatus('✗ Error: ' + error.message, 'error');
     }
   });
+  */
 
   function showStatus(message, type) {
     statusDiv.textContent = message;
